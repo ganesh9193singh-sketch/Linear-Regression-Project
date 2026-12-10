@@ -1,41 +1,41 @@
 # Linear Regression Project
 
-A beginner-friendly Linear Regression project using Python and the Advertising dataset.
+A beginner-friendly Linear Regression learning project using Python and the Advertising dataset.
 
 ## Project overview
 
-This project explores how advertising expenditure across TV, radio, and newspaper channels relates to product sales. It uses a simple linear regression workflow to understand the data, prepare features and target values, train a model, make predictions, and evaluate model performance.
+The project explores how advertising expenditure across TV, radio, and newspaper channels relates to product sales. The notebook is intended to cover data understanding, preparation, model training, prediction, and evaluation.
 
 ## Dataset
 
-- File: `Advertising.csv`
-- Features: `TV`, `radio`, `newspaper`
-- Target: `sales`
+- Dataset filename: `Advertising.csv`
+- Input features: `TV`, `radio`, `newspaper`
+- Target variable: `sales`
 
 ## Tools and libraries
 
-- Python
-- Jupyter Notebook
-- pandas
-- NumPy
-- Matplotlib / Seaborn
+- Python and Jupyter Notebook
+- pandas and NumPy
+- Matplotlib and Seaborn
 - scikit-learn
 
-## Project file
+## Files to add
 
-- `Ganesh Final Linear Regression.ipynb` — notebook containing the project workflow.
-- `Advertising.csv` — dataset used by the notebook.
+Upload these two project files to the repository root:
+
+1. `Ganesh Final Linear Regression.ipynb` — your Linear Regression notebook.
+2. `Advertising.csv` — the dataset used by the notebook.
 
 ## How to run
 
-1. Download or clone this repository.
+1. Download or clone this repository after adding the two files.
 2. Open the notebook in Jupyter Notebook, JupyterLab, or Google Colab.
 3. Keep `Advertising.csv` in the same folder as the notebook.
 4. Run the notebook cells in order.
 
 ## Learning objective
 
-The objective is to practise the end-to-end basics of a Linear Regression model, understand its coefficients and intercept, generate predictions, and review evaluation results.
+Practise the end-to-end basics of Linear Regression, interpret the model's intercept and coefficients, generate predictions, and review evaluation results.
 
 ---
 Created as a learning project.
