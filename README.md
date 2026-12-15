@@ -85,3 +85,8 @@ Open `Ganesh_Singh_Linear_Regression.ipynb` and run the cells from top to bottom
 
 ---
 *Created as a learning and portfolio project.*
+
+
+## Machine Learning Practice Sets
+
+- [Practice Set 1 — Simple Linear Regression](Practice_Set_1/README.md): salary prediction, data checks, visualization, train/test split, model fitting, prediction, R-squared, MAE, MSE, RMSE, and residual diagnostics.
