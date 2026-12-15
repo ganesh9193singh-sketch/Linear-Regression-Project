@@ -1,92 +1,51 @@
-# Advertising Sales Prediction — Linear Regression
+# Machine Learning Practice Repository
 
-A beginner-friendly end-to-end machine learning project that uses **Linear Regression** to study how advertising expenditure across TV, radio, and newspaper channels is associated with product sales.
+A collection of beginner-friendly machine-learning practice sets. Each practice set has its own folder, notebook, dataset, and learning notes where applicable.
 
-## Project objective
+## Practice sets
 
-Build and evaluate a regression model that predicts sales from advertising spend, understand the model coefficients, and compare whether using all three advertising channels performs better than using TV and radio only.
+### 1. [Practice Set — Advertising Sales Prediction](Practice_Set/README.md)
+The earlier project in this repository. It explores the relationship between advertising expenditure (TV, radio, and newspaper) and product sales using Linear Regression.
 
-> This is an educational analysis of an observational dataset. Correlation and model predictions do not prove that advertising spend causes sales to change.
+**Inside `Practice_Set/`:**
+- `README.md` — purpose, learning topics, and run instructions.
+- `data/Advertising.csv` — 200-row advertising dataset.
+- `notebooks/Ganesh_Singh_Linear_Regression.ipynb` — original notebook, with its data path updated for the folder structure.
 
-## Repository contents
+### 2. [Practice Set 1 — Simple Linear Regression (Salary Prediction)](Practice_Set_1/README.md)
+A separate beginner exercise using Experience to estimate Salary with Simple Linear Regression.
 
-| File | Description |
-|---|---|
-| `Ganesh_Singh_Linear_Regression.ipynb` | Main Jupyter Notebook with data exploration, visualisation, model training, prediction, evaluation, and residual analysis |
-| `Advertising.csv` | Dataset used by the notebook |
-| `requirements.txt` | Python libraries required to run the project |
-| `.gitignore` | Excludes temporary files and local environments |
+**Inside `Practice_Set_1/`:**
+- `README.md` — learning objectives and run instructions.
+- `data/Salary.csv` — 24 observations with Experience and Salary columns.
+- `notebooks/01_Simple_Linear_Regression_Salary.ipynb` — step-by-step commented notebook.
+- `Exercises.md` — independent practice tasks and viva questions.
+- `requirements.txt` — libraries required for this practice set.
 
-## Dataset
+## What does “Practice Set” mean?
 
-- **Rows:** 200 observations
-- **Input features:** `TV`, `radio`, `newspaper`
-- **Target:** `sales`
-- The notebook reads the first CSV column as the row index.
+A **Practice Set** is a self-contained learning exercise: it gives you a dataset, a notebook to work through, and a clear topic to practise. The two folders are separate exercises, not two parts of one dataset. Complete the notebook, understand each step, and then try the questions independently.
 
-## Tools and libraries
+## Setup
 
-- Python
-- pandas and NumPy
-- Matplotlib and Seaborn
-- scikit-learn
-- Jupyter Notebook
-
-## What the notebook covers
-
-1. Import the dataset and inspect its structure.
-2. Check data types, summary statistics, missing values, and possible outliers.
-3. Explore relationships using boxplots, pairplots, histograms, and a correlation heatmap.
-4. Split the data into training and testing sets (70% / 30%).
-5. Train a Linear Regression model and interpret its intercept and coefficients.
-6. Generate predictions and evaluate them using MAE, MSE, RMSE, and R².
-7. Review actual-vs-predicted and residual plots.
-8. Compare a model using all three features with a model using TV and radio only.
-
-## Run the project
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/ganesh9193singh-sketch/Linear-Regression-Project.git
-cd Linear-Regression-Project
-```
-
-### 2. Install dependencies
-
-It is recommended to use a virtual environment.
-
-```bash
-python -m venv .venv
-```
-
-Activate it:
-
-- Windows: `.venv\\Scripts\\activate`
-- macOS / Linux: `source .venv/bin/activate`
-
-Then install the required libraries:
+Install the shared dependencies from the repository root:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 3. Launch the notebook
+Launch Jupyter:
 
 ```bash
 jupyter notebook
 ```
 
-Open `Ganesh_Singh_Linear_Regression.ipynb` and run the cells from top to bottom. Keep `Advertising.csv` in the same folder as the notebook.
+Open the notebook inside the practice folder you want to study. Each notebook uses a relative path to its own `data/` folder.
 
-## Author
+## Suggested learning order
 
-**Ganesh Singh**
+1. Complete **Practice Set** to explore a regression project with multiple advertising inputs.
+2. Complete **Practice Set 1** to focus on one input variable, the regression equation, residuals, and evaluation metrics.
+3. Move to a new practice set only after you can explain the code and results in your own words.
 
----
-*Created as a learning and portfolio project.*
-
-
-## Machine Learning Practice Sets
-
-- [Practice Set 1 — Simple Linear Regression](Practice_Set_1/README.md): salary prediction, data checks, visualization, train/test split, model fitting, prediction, R-squared, MAE, MSE, RMSE, and residual diagnostics.
+**Author:** Ganesh Singh
