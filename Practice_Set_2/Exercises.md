@@ -1,4 +1,4 @@
-# Practice Set 1 — Exercises
+# Practice Set 2 — Exercises
 
 Topic: Simple Linear Regression | Dataset: data/Salary.csv
 

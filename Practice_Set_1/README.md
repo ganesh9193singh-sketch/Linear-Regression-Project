@@ -1,26 +1,37 @@
-# Practice Set 1 — Simple Linear Regression
+# Practice Set 1 — Advertising Sales Prediction
 
-Beginner-friendly ML practice based on the salary dataset shared for the Simple Linear Regression lesson.
+**Level:** Beginner  
+**Topic:** Linear Regression with multiple input features  
+**Dataset:** Advertising.csv (200 observations)
 
-## Files
-- notebooks/01_Simple_Linear_Regression_Salary.ipynb — guided, commented notebook.
-- data/Salary.csv — dataset used by the notebook (24 rows, 2 columns).
-- Exercises.md — independent exercises and viva questions.
-- requirements.txt — required Python packages.
+## Purpose
+This is the first machine-learning exercise in this repository. It uses advertising expenditure on TV, radio, and newspaper to study how those inputs are associated with product sales.
 
-## How to run
-1. Download or clone this repository.
-2. Open Practice_Set_1/notebooks in Jupyter Notebook or VS Code.
-3. Install packages with: pip install -r Practice_Set_1/requirements.txt
-4. Run notebook cells from top to bottom. Keep the data folder beside the notebooks folder.
+## What is inside
+- `notebooks/Ganesh_Singh_Linear_Regression.ipynb` — the original guided Jupyter notebook.
+- `data/Advertising.csv` — the dataset used by the notebook.
+- `README.md` — this guide.
 
-## Learning sequence
-Data understanding → validation → visualization → correlation → train/test split → model fitting → prediction → evaluation → residual diagnostics → new predictions.
+## Learning topics
+1. Load and inspect a CSV dataset.
+2. Understand rows, columns, data types, and summary statistics.
+3. Check missing values and inspect unusual observations.
+4. Visualize relationships between advertising channels and sales.
+5. Prepare independent variables (X) and target (y).
+6. Train and evaluate Linear Regression models.
+7. Interpret coefficients and compare prediction errors.
 
-## Important notes
-- The notebook keeps the teacher's split settings: test_size=1/3 and random_state=0.
-- High salary values are flagged for investigation, not automatically deleted.
-- The small teaching dataset is not intended for real salary decisions.
-- Every code cell contains an Approach comment and an Insight comment.
+## Run this practice
+From the repository root, install the project libraries:
 
-First complete the guided notebook, then attempt Exercises.md without looking back.
+```bash
+pip install -r requirements.txt
+```
+
+Open the notebook in Jupyter or VS Code. The notebook and CSV are stored together under this practice folder, so its data-loading path is adjusted to `../data/Advertising.csv`.
+
+## Important learning note
+The dataset is observational. A relationship between advertising spend and sales does not, by itself, prove that advertising caused a change in sales. Treat the model as a learning exercise, not a business guarantee.
+
+---
+**Practice Set** is the earlier Advertising Sales Prediction exercise. Continue with **Practice Set 2** for the separate Simple Linear Regression salary exercise.
